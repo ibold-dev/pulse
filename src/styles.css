@@ -1,0 +1,31 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b0e14;
+  color: #e6edf3;
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+main { max-width: 1040px; margin: 0 auto; padding: 24px 20px 60px; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 16px; }
+h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
+.sub { margin: 2px 0 0; color: #8b949e; font-size: 12px; }
+.tools { display: flex; gap: 8px; }
+button {
+  background: #1a2029; color: #e6edf3; border: 1px solid #30363d;
+  border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer;
+}
+button:hover { background: #222a36; }
+button.primary { background: #ffd43b; color: #111; border-color: #ffd43b; font-weight: 700; }
+canvas { display: block; width: 100%; border: 1px solid #232c3a; border-radius: 12px; background: #0d1119; }
+.summary { display: flex; gap: 24px; color: #8b949e; font-size: 12px; padding: 10px 2px; }
+.rail { border: 1px solid #232c3a; border-radius: 12px; overflow: hidden; }
+.railHead { display: flex; justify-content: space-between; padding: 10px 14px; color: #8b949e; font-size: 12px; background: #0d1119; }
+.rail ul { list-style: none; margin: 0; padding: 0; max-height: 320px; overflow: auto; }
+.rail li { display: grid; grid-template-columns: 28px 70px 80px 1fr; gap: 10px; align-items: center; padding: 6px 12px; border-top: 1px solid #1b2230; font-family: ui-monospace, monospace; font-size: 12px; }
+.rail li.error .msg { color: #ff7b72; }
+.rail li.warn .msg { color: #d29922; }
+.rail time { color: #8b949e; }
+.rail .svc { color: #79c0ff; }
+.pin { background: none; border: 0; color: #30363d; padding: 0; font-size: 14px; }
+.pin.on { color: #ffd43b; }
